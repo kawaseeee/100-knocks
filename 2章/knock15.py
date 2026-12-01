@@ -12,3 +12,6 @@ for i in range(n):
 
     with open(f"outputs/chunk_{i}.txt", "w", encoding="utf-8") as f:
         f.writelines(lines[start:end])
+
+# Unix command:
+# split -n 10 -d popular-names.txt output/part
