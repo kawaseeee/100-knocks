@@ -7,3 +7,6 @@ random.shuffle(lines)
 
 for line in lines:
     print(line, end="")
+
+# Unix command:
+# shuf popular-names.txt
