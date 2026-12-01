@@ -1,0 +1,5 @@
+和集合: {'di', 'ra', 'se', 'ag', 'ar', 'ad', 'is', 'ap', 'ph', 'pa', 'gr'}
+積集合: {'ar', 'pa', 'ra', 'ap'}
+差集合: {'di', 'is', 'ad', 'se'}
+'se' in X: True
+'se' in Y: False

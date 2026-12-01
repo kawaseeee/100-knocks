@@ -1,0 +1,2 @@
+文字tri-gram: ['Iam', 'ama', 'man', 'anN', 'nNL', 'NLP', 'LPe', 'Per']
+単語bi-gram: [['I', 'am'], ['am', 'an'], ['an', 'NLPer']]
