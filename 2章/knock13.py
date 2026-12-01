@@ -4,3 +4,6 @@ with open("popular-names.txt", "r", encoding="utf-8") as f:
         if not line:
             break
         print(line.rstrip("\n").replace("\t", " "))
+
+# Unix command:
+# head -n 10 popular-names.txt | tr '\t' ' '
