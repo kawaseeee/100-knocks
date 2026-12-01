@@ -9,3 +9,6 @@ sorted_lines = sorted(
 
 for line in sorted_lines:
     print(line, end="")
+
+# Unix command:
+# sort -t $'\t' -k 3,3nr popular-names.txt
