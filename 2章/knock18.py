@@ -7,3 +7,6 @@ counts = Counter(names)
 
 for name, count in counts.most_common():
     print(count, name)
+
+# Unix command:
+# cut -f 1 popular-names.txt | sort | uniq -c | sort -nr
