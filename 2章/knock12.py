@@ -5,3 +5,6 @@ with open("popular-names.txt", "r", encoding="utf-8") as f:
 
 for line in last_lines:
     print(line, end="")
+
+# Unix command:
+# tail -n 10 popular-names.txt
