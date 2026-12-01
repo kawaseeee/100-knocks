@@ -7,3 +7,6 @@ with open("popular-names.txt", "r", encoding="utf-8") as f:
 
 for name in sorted(names):
     print(name)
+
+# Unix command:
+# cut -f 1 popular-names.txt | sort | uniq
